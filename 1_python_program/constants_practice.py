@@ -1,0 +1,5 @@
+print(type(True))
+print(type(False))
+print(type(None))
+print(type(Ellipsis))
+print(type(__debug__))
