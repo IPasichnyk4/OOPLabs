@@ -1,4 +1,4 @@
 from datetime import datetime
-name = "Іра"
-location = "Львів"
+name = "Ira"
+location = "Lviv"
 print(f"{name} start programming at {datetime.now()}. {location} is the best city!")
